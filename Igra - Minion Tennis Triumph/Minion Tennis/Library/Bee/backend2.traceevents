@@ -1,0 +1,325 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1717668785050367, "dur":20142, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1717668785070520, "dur":169, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1717668785070739, "dur":226, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1717668785071145, "dur":73, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/level1" }}
+,{ "pid":12345, "tid":0, "ts":1717668785071501, "dur":95, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/level5.resS" }}
+,{ "pid":12345, "tid":0, "ts":1717668785071601, "dur":66, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/resources.assets" }}
+,{ "pid":12345, "tid":0, "ts":1717668785071963, "dur":51, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":0, "ts":1717668785072294, "dur":59, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets5.assets" }}
+,{ "pid":12345, "tid":0, "ts":1717668785072463, "dur":88, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1717668785072616, "dur":86, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1717668785072902, "dur":80, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1717668785073432, "dur":91, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1717668785073586, "dur":74, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1717668785073882, "dur":86, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1717668785074307, "dur":52, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1717668785074466, "dur":83, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":0, "ts":1717668785074627, "dur":86, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":0, "ts":1717668785075052, "dur":94, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":0, "ts":1717668785075225, "dur":82, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":0, "ts":1717668785075367, "dur":53, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":0, "ts":1717668785075492, "dur":82, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":0, "ts":1717668785075735, "dur":83, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":0, "ts":1717668785075984, "dur":82, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":0, "ts":1717668785071008, "dur":5087, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1717668785076097, "dur":266765, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1717668785342863, "dur":151, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1717668785343139, "dur":1842, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1717668785071649, "dur":4523, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785076177, "dur":248, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785076426, "dur":298, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785076724, "dur":779, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785077503, "dur":1324, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785078867, "dur":78, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785078946, "dur":68, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079047, "dur":90, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079162, "dur":56, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079218, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079301, "dur":60, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"D:\\New folder\\2022.3.21f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\web.config" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079300, "dur":62, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079363, "dur":107, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079488, "dur":68, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079557, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079616, "dur":58, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079725, "dur":143, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079877, "dur":72, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":1, "ts":1717668785079950, "dur":59, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080010, "dur":66, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080124, "dur":77, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080202, "dur":59, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080265, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"D:\\New folder\\2022.3.21f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\web.config" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080263, "dur":54, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080317, "dur":103, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080421, "dur":91, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080548, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080647, "dur":64, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080746, "dur":88, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080866, "dur":71, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080946, "dur":265, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"D:\\New folder\\2022.3.21f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\web.config" }}
+,{ "pid":12345, "tid":1, "ts":1717668785080944, "dur":268, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081213, "dur":95, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081309, "dur":86, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081398, "dur":52, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081451, "dur":77, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081528, "dur":75, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081608, "dur":50, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"D:\\New folder\\2022.3.21f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\machine.config" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081606, "dur":53, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081660, "dur":72, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081732, "dur":58, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081836, "dur":65, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081901, "dur":58, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":1, "ts":1717668785081961, "dur":50, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082012, "dur":91, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082133, "dur":73, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"D:\\New folder\\2022.3.21f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082131, "dur":76, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082208, "dur":70, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082279, "dur":59, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082340, "dur":52, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082393, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082454, "dur":58, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082515, "dur":62, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Temp\\StagingArea\\WindowsPlayer.exe" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082514, "dur":64, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska.exe" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082630, "dur":52, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785082686, "dur":1409, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska.exe" }}
+,{ "pid":12345, "tid":1, "ts":1717668785090487, "dur":548, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785084535, "dur":6544, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":1, "ts":1717668785091204, "dur":1229, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785092503, "dur":62, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785092587, "dur":1275, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785093924, "dur":1595, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785095646, "dur":1050, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785096816, "dur":1201, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785098063, "dur":50, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785098134, "dur":4173, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785104176, "dur":78, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785102432, "dur":1835, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785106636, "dur":68, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785104307, "dur":2431, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785106851, "dur":1358, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785108321, "dur":1351, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785109791, "dur":944, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785110804, "dur":1268, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785112143, "dur":946, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785113214, "dur":1055, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785114317, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785114414, "dur":1430, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785116988, "dur":59, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785115910, "dur":1169, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785117166, "dur":1621, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785118813, "dur":177, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785120025, "dur":57, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785119013, "dur":1094, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785120204, "dur":979, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785121289, "dur":1393, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785123909, "dur":147, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785122928, "dur":1162, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785124153, "dur":1363, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785125604, "dur":1320, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785126946, "dur":74, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785127069, "dur":1714, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785128964, "dur":1252, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785130328, "dur":1517, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785131958, "dur":1453, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785133431, "dur":83, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785133544, "dur":1056, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785134700, "dur":1094, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785135932, "dur":1297, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785137323, "dur":849, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785138235, "dur":960, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785140821, "dur":90, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785139285, "dur":1667, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785141019, "dur":243, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785141266, "dur":1054, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1717668785142401, "dur":1069, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets5.resource" }}
+,{ "pid":12345, "tid":1, "ts":1717668785143537, "dur":975, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets5.assets" }}
+,{ "pid":12345, "tid":1, "ts":1717668785145760, "dur":80, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785144598, "dur":1308, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets4.resource" }}
+,{ "pid":12345, "tid":1, "ts":1717668785146102, "dur":81, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785146193, "dur":1205, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets4.assets" }}
+,{ "pid":12345, "tid":1, "ts":1717668785150059, "dur":73, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785147514, "dur":2661, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets2.resource" }}
+,{ "pid":12345, "tid":1, "ts":1717668785151463, "dur":168, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785150326, "dur":1329, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets2.assets" }}
+,{ "pid":12345, "tid":1, "ts":1717668785151787, "dur":74, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785151866, "dur":4035, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":1, "ts":1717668785156051, "dur":1557, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":1, "ts":1717668785157699, "dur":78, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785159412, "dur":166, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785157802, "dur":1838, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":1, "ts":1717668785159820, "dur":1271, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":1, "ts":1717668785161210, "dur":128, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785161349, "dur":1311, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/resources.assets" }}
+,{ "pid":12345, "tid":1, "ts":1717668785162810, "dur":1378, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level5" }}
+,{ "pid":12345, "tid":1, "ts":1717668785164324, "dur":337, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785170698, "dur":144, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785164666, "dur":6263, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level4" }}
+,{ "pid":12345, "tid":1, "ts":1717668785171005, "dur":112, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785173194, "dur":147, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785171122, "dur":2230, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level1.resS" }}
+,{ "pid":12345, "tid":1, "ts":1717668785173401, "dur":144, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785175109, "dur":98, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1717668785173607, "dur":1614, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":1, "ts":1717668785175291, "dur":167570, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1717668785071635, "dur":4478, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1717668785076118, "dur":2469, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1717668785083953, "dur":78, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1717668785082612, "dur":1645, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
+,{ "pid":12345, "tid":2, "ts":1717668785084262, "dur":118, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1717668785084398, "dur":13827, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":2, "ts":1717668785098474, "dur":105, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\admin\\Desktop\\Unity\\Igra - Minion Tennis Triumph\\Minion Tennis\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":2, "ts":1717668785098581, "dur":193, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\admin\\Desktop\\Unity\\Igra - Minion Tennis Triumph\\Minion Tennis\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":2, "ts":1717668785098776, "dur":322, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\admin\\Desktop\\Unity\\Igra - Minion Tennis Triumph\\Minion Tennis\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":2, "ts":1717668785099100, "dur":406, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\admin\\Desktop\\Unity\\Igra - Minion Tennis Triumph\\Minion Tennis\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":2, "ts":1717668785099508, "dur":643, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\admin\\Desktop\\Unity\\Igra - Minion Tennis Triumph\\Minion Tennis\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":2, "ts":1717668785100153, "dur":145, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\admin\\Desktop\\Unity\\Igra - Minion Tennis Triumph\\Minion Tennis\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":2, "ts":1717668785100300, "dur":575, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\admin\\Desktop\\Unity\\Igra - Minion Tennis Triumph\\Minion Tennis\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":2, "ts":1717668785100878, "dur":149, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\admin\\Desktop\\Unity\\Igra - Minion Tennis Triumph\\Minion Tennis\\Library\\PackageCache\\com.unity.visualscripting@1.9.1\\Runtime\\VisualScripting.Flow\\Dependencies\\NCalc\\Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":2, "ts":1717668785101127, "dur":119, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\Playerc48f80f4-inputdata.json" }}
+,{ "pid":12345, "tid":2, "ts":1717668785084261, "dur":17149, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1717668785101692, "dur":78, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1717668785102324, "dur":229414, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1717668785334095, "dur":7653, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1717668785334094, "dur":7656, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/Seminarska_Data/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1717668785341780, "dur":1041, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/boot.config" }}
+,{ "pid":12345, "tid":3, "ts":1717668785071906, "dur":4308, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785076215, "dur":410, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785076625, "dur":180, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785076805, "dur":285, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785077090, "dur":1622, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785078713, "dur":54, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/admin/Desktop/Unity/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":3, "ts":1717668785083435, "dur":123, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785083563, "dur":5567, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":3, "ts":1717668785089318, "dur":4326, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785095607, "dur":69, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785093717, "dur":1987, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785095839, "dur":1226, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785097132, "dur":1157, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785098350, "dur":1123, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785099538, "dur":1781, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785101374, "dur":1230, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785102638, "dur":2058, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785108006, "dur":70, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785104753, "dur":3362, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785108243, "dur":1425, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785109806, "dur":1023, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785115067, "dur":55, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785110901, "dur":4233, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785115158, "dur":134, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785115313, "dur":837, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785116257, "dur":1053, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785117425, "dur":2336, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785119827, "dur":1315, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785121209, "dur":1368, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785122719, "dur":1239, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785125108, "dur":73, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785124064, "dur":1147, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785125298, "dur":1139, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785126530, "dur":1244, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785127833, "dur":209, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785128077, "dur":990, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785129138, "dur":1591, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785130752, "dur":134, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785130908, "dur":1151, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785132143, "dur":1395, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785133652, "dur":60, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785133716, "dur":1016, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785134795, "dur":7484, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785142403, "dur":950, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1717668785143417, "dur":1369, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets5.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1717668785144892, "dur":1600, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets4.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1717668785146550, "dur":122, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785146694, "dur":1135, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets3.assets" }}
+,{ "pid":12345, "tid":3, "ts":1717668785147958, "dur":2618, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets2.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1717668785150677, "dur":1305, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":3, "ts":1717668785155806, "dur":211, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785152083, "dur":4111, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1717668785156243, "dur":276, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785156530, "dur":199, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785159921, "dur":66, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785156739, "dur":3276, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":3, "ts":1717668785160157, "dur":59, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785160220, "dur":2341, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1717668785162627, "dur":77, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785163876, "dur":122, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785162724, "dur":1420, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level5.resS" }}
+,{ "pid":12345, "tid":3, "ts":1717668785164370, "dur":1221, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level4.resS" }}
+,{ "pid":12345, "tid":3, "ts":1717668785165727, "dur":60, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785165805, "dur":1452, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level3.resS" }}
+,{ "pid":12345, "tid":3, "ts":1717668785167456, "dur":1021, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level3" }}
+,{ "pid":12345, "tid":3, "ts":1717668785170034, "dur":146, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785168716, "dur":1489, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level2.resS" }}
+,{ "pid":12345, "tid":3, "ts":1717668785170388, "dur":1100, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level2" }}
+,{ "pid":12345, "tid":3, "ts":1717668785171582, "dur":1670, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level0.resS" }}
+,{ "pid":12345, "tid":3, "ts":1717668785173311, "dur":137, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1717668785173470, "dur":3488, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1717668785177024, "dur":165817, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785071752, "dur":4446, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785076201, "dur":266, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785076467, "dur":215, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785076683, "dur":458, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785077141, "dur":1456, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785078608, "dur":1800, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785081149, "dur":3916, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/app.info" }}
+,{ "pid":12345, "tid":4, "ts":1717668785089358, "dur":66, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785085321, "dur":4130, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785089543, "dur":89, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785089637, "dur":4010, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785093710, "dur":82, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785093807, "dur":1302, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785096473, "dur":449, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785095244, "dur":1689, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785096989, "dur":165, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785097158, "dur":2384, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785099646, "dur":1347, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785101052, "dur":62, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785101137, "dur":1340, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785102517, "dur":1200, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785103848, "dur":72, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785103925, "dur":1094, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785108012, "dur":166, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785105121, "dur":3068, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785108281, "dur":1495, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785109847, "dur":1049, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785112309, "dur":73, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785110948, "dur":1452, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785112500, "dur":62, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785112566, "dur":855, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785113479, "dur":107, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785113606, "dur":1041, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785114725, "dur":1180, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785116908, "dur":89, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785115959, "dur":1078, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785117121, "dur":1096, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785118286, "dur":91, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785118405, "dur":1212, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785119699, "dur":1585, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785121378, "dur":1427, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785124536, "dur":75, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785122858, "dur":1783, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785124724, "dur":1171, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785125980, "dur":1292, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785127315, "dur":73, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785127446, "dur":1367, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785129034, "dur":1264, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785130358, "dur":1521, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785131947, "dur":1187, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785133206, "dur":1311, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785134610, "dur":1181, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785135876, "dur":1032, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785136981, "dur":1547, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785138548, "dur":160, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785138726, "dur":843, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785139589, "dur":224, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785141024, "dur":114, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785139844, "dur":1306, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785141227, "dur":1084, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785142407, "dur":28824, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":4, "ts":1717668785171253, "dur":60, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785171342, "dur":1016, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level1" }}
+,{ "pid":12345, "tid":4, "ts":1717668785174650, "dur":63, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1717668785172501, "dur":2257, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/level0" }}
+,{ "pid":12345, "tid":4, "ts":1717668785174892, "dur":1358, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/admin/Desktop/Unity/Seminarska_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":4, "ts":1717668785176289, "dur":166554, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1717668785348187, "dur":1677, "ph":"X", "name": "ProfilerWriteOutput" }
+,
